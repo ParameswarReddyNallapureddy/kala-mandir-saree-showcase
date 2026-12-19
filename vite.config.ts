@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/kala-mandir-saree-showcase/' : '/',
+  base: command === 'build' ? '/kala-mandir-silk-showcase/' : '/',
   plugins: [react(), tailwindcss()],
 }))
